@@ -1,0 +1,41 @@
+{
+  "name": "zkap-zkp-quickstart",
+  "version": "1.0.0",
+  "description": "Step-by-step quickstart for ZKAP zero-knowledge authentication protocol",
+  "license": "MIT OR Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "check": "bash scripts/00-check-prerequisites.sh",
+    "setup:repos": "bash scripts/01-setup-repos.sh",
+    "download:artifacts": "bash scripts/02a-download-artifacts.sh",
+    "build:circuit": "bash scripts/02b-build-circuit.sh",
+    "setup:contracts": "bash scripts/03-setup-contracts.sh",
+    "node:start": "bash scripts/04-start-local-node.sh",
+    "deploy": "bash scripts/05-deploy-contracts.sh",
+    "step:hashes": "npx tsx src/steps/01-generate-hashes.ts",
+    "step:merkle": "npx tsx src/steps/02-setup-merkle-tree.ts",
+    "step:anchor": "npx tsx src/steps/03-generate-anchor.ts",
+    "step:wallet": "npx tsx src/steps/04-create-wallet.ts",
+    "step:send-tx": "npx tsx src/steps/05-send-transaction.ts",
+    "step:oauth": "npx tsx src/steps/06-get-oauth-token.ts",
+    "step:update-key": "npx tsx src/steps/07-update-tx-key.ts",
+    "all": "bash scripts/99-run-all.sh"
+  },
+  "dependencies": {
+    "@baerae/zkap-aa": "^0.1.4",
+    "@baerae/zkap-zkp": "0.1.8",
+    "@baerae/zkap-zkp-node": "0.1.8",
+    "dotenv": "^16.4.0",
+    "ethers": "^6.10.0",
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Cloned repos (users clone fresh)
+repos/
+
+# Environment
+.env
+
+# Step output files (generated at runtime)
+.zkap-*.json
+
+# Circuit artifacts (large files)
+*.key
+
+# Build output
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# OMC
+.omc/
+
+# prove benchmark artifacts (bench/ scripts are tracked; results are not)
+bench/results/
+.zkap-e2e-proof-request.json
